@@ -1,0 +1,244 @@
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>John Yak, MS, MBA | Technology Professional</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .hero-gradient { background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%); }
+        .glass-card { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(10px); }
+        .sticky-sidebar { top: 2rem; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900 leading-relaxed">
+
+    <!-- Header / Hero Section -->
+    <header class="hero-gradient text-white py-16 px-6 shadow-xl">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="text-center md:text-left">
+                <h1 class="text-4xl md:text-6xl font-bold mb-2">John Yak, MS, MBA</h1>
+                <p class="text-xl text-blue-300 font-light mb-6 uppercase tracking-widest">Technology Leader & Cloud Enterprise Expert</p>
+                <div class="flex flex-wrap gap-4 justify-center md:justify-start text-sm">
+                    <a href="tel:8023735480" class="flex items-center gap-2 hover:text-blue-400 transition-colors">
+                        <i class="fas fa-phone"></i> 802-373-5480
+                    </a>
+                    <a href="mailto:ayak1@wgu.edu" class="flex items-center gap-2 hover:text-blue-400 transition-colors">
+                        <i class="fas fa-envelope"></i> ayak1@wgu.edu
+                    </a>
+                    <a href="https://www.linkedin.com/in/john-yak-7ab08241/" target="_blank" class="flex items-center gap-2 hover:text-blue-400 transition-colors">
+                        <i class="fab fa-linkedin"></i> LinkedIn
+                    </a>
+                </div>
+            </div>
+            <div class="text-center md:text-right">
+                <div class="bg-blue-600 px-6 py-4 rounded-lg shadow-lg">
+                    <p class="text-sm uppercase font-bold tracking-wider mb-1">Expertise In</p>
+                    <p class="text-lg">Legal Tech • Healthcare SaaS • Cloud Infrastructure</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 py-12">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+            
+            <!-- Sidebar: Skills & Certifications -->
+            <aside class="lg:col-span-4 space-y-8">
+                <div class="sticky-sidebar">
+                    <section class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 mb-8">
+                        <h3 class="text-xl font-bold mb-4 border-b pb-2 text-gray-800">Professional Summary</h3>
+                        <p class="text-gray-600 text-sm italic">
+                            Over 15 years of experience leading by example with technology and business acumen. Expertise in managing cloud software, virtualization, and IP networks across diverse sectors.
+                        </p>
+                    </section>
+
+                    <section class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 mb-8">
+                        <h3 class="text-xl font-bold mb-4 border-b pb-2 text-gray-800">Certifications</h3>
+                        <ul class="space-y-2 text-sm text-gray-700">
+                            <li><i class="fas fa-certificate text-blue-600 mr-2"></i>Agile Project Manager</li>
+                            <li><i class="fas fa-certificate text-blue-600 mr-2"></i>Certified Dell Boomi Admin/Dev</li>
+                            <li><i class="fas fa-certificate text-blue-600 mr-2"></i>Google Cloud Associate Engineer</li>
+                            <li><i class="fas fa-certificate text-blue-600 mr-2"></i>AWS Practitioner</li>
+                            <li><i class="fas fa-certificate text-blue-600 mr-2"></i>Okta Certified Professional</li>
+                            <li><i class="fas fa-certificate text-blue-600 mr-2"></i>Atlassian Jira Administrator</li>
+                            <li><i class="fas fa-certificate text-blue-600 mr-2"></i>ITIL Foundation</li>
+                        </ul>
+                    </section>
+
+                    <section class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 mb-8">
+                        <h3 class="text-xl font-bold mb-4 border-b pb-2 text-gray-800">Technical Arsenal</h3>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-gray-100 px-3 py-1 rounded-full text-xs font-semibold text-gray-600">SQL/MySQL</span>
+                            <span class="bg-gray-100 px-3 py-1 rounded-full text-xs font-semibold text-gray-600">Jira/JSM</span>
+                            <span class="bg-gray-100 px-3 py-1 rounded-full text-xs font-semibold text-gray-600">REST APIs</span>
+                            <span class="bg-gray-100 px-3 py-1 rounded-full text-xs font-semibold text-gray-600">Linux/Unix</span>
+                            <span class="bg-gray-100 px-3 py-1 rounded-full text-xs font-semibold text-gray-600">Python/Bash</span>
+                            <span class="bg-gray-100 px-3 py-1 rounded-full text-xs font-semibold text-gray-600">VMware/Hyper-V</span>
+                            <span class="bg-gray-100 px-3 py-1 rounded-full text-xs font-semibold text-gray-600">Salesforce</span>
+                            <span class="bg-gray-100 px-3 py-1 rounded-full text-xs font-semibold text-gray-600">Zendesk</span>
+                        </div>
+                    </section>
+
+                    <section class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
+                        <h3 class="text-xl font-bold mb-4 border-b pb-2 text-gray-800">Education</h3>
+                        <div class="mb-4">
+                            <p class="font-bold text-sm">Western Governors University</p>
+                            <p class="text-xs text-gray-500 italic">MS in IT Management / MBA</p>
+                        </div>
+                        <div>
+                            <p class="font-bold text-sm">Vermont Technical College</p>
+                            <p class="text-xs text-gray-500 italic">BS in Computer Science</p>
+                        </div>
+                    </section>
+                </div>
+            </aside>
+
+            <!-- Main Content: Professional Experience -->
+            <div class="lg:col-span-8 space-y-12">
+                <h2 class="text-3xl font-bold text-gray-800 flex items-center gap-3">
+                    <i class="fas fa-briefcase text-blue-600"></i> Professional Journey
+                </h2>
+
+                <!-- Atlassian -->
+                <div class="relative pl-8 border-l-2 border-blue-200">
+                    <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-blue-600 ring-4 ring-white"></div>
+                    <div class="flex flex-col md:flex-row justify-between mb-4">
+                        <div>
+                            <h4 class="text-xl font-bold text-gray-900">Sr. Principal Support Engineer (Cloud Enterprise)</h4>
+                            <p class="text-blue-600 font-semibold">Atlassian</p>
+                        </div>
+                        <p class="text-sm text-gray-500 font-medium">Nov 2022 – Present | TX</p>
+                    </div>
+                    <ul class="list-disc list-outside ml-4 space-y-2 text-gray-600 text-sm">
+                        <li>Provide expert-level technical support for Jira Core products to enterprise clients, ensuring swift resolution of issues and minimal disruption.</li>
+                        <li>Diagnosed complex system configurations by correlating Splunk logs, Grafana metrics, and browser console errors.</li>
+                        <li>Collaborate with product development to identify and resolve product bugs, enhancing Jira Core functionalities.</li>
+                        <li>Scoped incidents, reproduced defects, and provided clear escalation paths to engineering, reducing time to fix.</li>
+                        <li>Developed comprehensive documentation and knowledge base articles to improve first-contact resolutions.</li>
+                        <li>Monitored support metrics to identify trends and implement strategies for support efficiency.</li>
+                        <li>Diagnosed and fixed frontend issues using Chrome DevTools, reducing mean time to resolution.</li>
+                    </ul>
+                    <div class="mt-4 grid grid-cols-1 md:grid-cols-2 gap-3 bg-blue-50 p-4 rounded-xl">
+                        <p class="text-xs font-bold text-blue-800 uppercase col-span-2">Key Achievements</p>
+                        <div class="text-xs text-blue-700">• Employee of the Quarter</div>
+                        <div class="text-xs text-blue-700">• 20% Reduction in response time</div>
+                        <div class="text-xs text-blue-700">• 10% Increase in team productivity</div>
+                        <div class="text-xs text-blue-700">• 100% Retention in onboarding project</div>
+                    </div>
+                </div>
+
+                <!-- Intapp -->
+                <div class="relative pl-8 border-l-2 border-blue-200">
+                    <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-blue-400 ring-4 ring-white"></div>
+                    <div class="flex flex-col md:flex-row justify-between mb-4">
+                        <div>
+                            <h4 class="text-xl font-bold text-gray-900">Senior Enterprise Support Engineer</h4>
+                            <p class="text-blue-600 font-semibold">Intapp</p>
+                        </div>
+                        <p class="text-sm text-gray-500 font-medium">Nov 2019 – Nov 2022 | Charlotte, NC</p>
+                    </div>
+                    <ul class="list-disc list-outside ml-4 space-y-2 text-gray-600 text-sm">
+                        <li>Maintained customer satisfaction for strategic accounts by coordinating support plans with management.</li>
+                        <li>Utilized SSH and troubleshooting tools for Linux distributions (Ubuntu) and services like MySQL.</li>
+                        <li>Applied solutions for Web services (SOAP & REST) integration and SQL query performance tuning.</li>
+                        <li>Examined cloud tenant logs using Kibana elastic search to identify and fix root causes.</li>
+                        <li>Authored training documentation for Risk and Compliance products.</li>
+                        <li>Achieved 100% CSAT recognition for service delivery.</li>
+                    </ul>
+                </div>
+
+                <!-- WellSky -->
+                <div class="relative pl-8 border-l-2 border-blue-200">
+                    <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-blue-400 ring-4 ring-white"></div>
+                    <div class="flex flex-col md:flex-row justify-between mb-4">
+                        <div>
+                            <h4 class="text-xl font-bold text-gray-900">Sr. Technical Analyst, Human Services</h4>
+                            <p class="text-blue-600 font-semibold">WellSky</p>
+                        </div>
+                        <p class="text-sm text-gray-500 font-medium">Nov 2016 – Dec 2019 | Williston, VT</p>
+                    </div>
+                    <ul class="list-disc list-outside ml-4 space-y-2 text-gray-600 text-sm">
+                        <li>Provided system-level support for multi-user financial and clinical applications (Medicaid Claims).</li>
+                        <li>Managed strategic business accounts with high volumes of complex technical software issues.</li>
+                        <li>Achieved 100% first-rate resolution for product defects in federal and state Medicaid workflows.</li>
+                        <li>Performed SQL traces to identify root causes and coordinated with development for permanent fixes.</li>
+                        <li>Performed software analysis/testing to differentiate between user error and application defects.</li>
+                        <li>Named "Mediware STAR of the quarter" multiple times for outstanding service.</li>
+                    </ul>
+                </div>
+
+                <!-- Quadric -->
+                <div class="relative pl-8 border-l-2 border-blue-200">
+                    <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-gray-300 ring-4 ring-white"></div>
+                    <div class="flex flex-col md:flex-row justify-between mb-4">
+                        <div>
+                            <h4 class="text-xl font-bold text-gray-900">Application Support Engineer</h4>
+                            <p class="text-blue-600 font-semibold">Quadric Software, Inc</p>
+                        </div>
+                        <p class="text-sm text-gray-500 font-medium">Winooski, VT</p>
+                    </div>
+                    <ul class="list-disc list-outside ml-4 space-y-2 text-gray-600 text-sm">
+                        <li>Administered "Alike" backup software for virtualized infrastructures (XenServer/Hyper-V).</li>
+                        <li>Established triage strategies and performed automated functional software testing (QA).</li>
+                        <li>Improved customer satisfaction from 65% to 95% and maintained 95% target SLAs.</li>
+                        <li>Resolved product design and launch concerns to meet targeted business goals.</li>
+                    </ul>
+                </div>
+
+                <!-- CPA Sites -->
+                <div class="relative pl-8 border-l-2 border-blue-200">
+                    <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-gray-300 ring-4 ring-white"></div>
+                    <div class="flex flex-col md:flex-row justify-between mb-4">
+                        <div>
+                            <h4 class="text-xl font-bold text-gray-900">Technical Account Manager</h4>
+                            <p class="text-blue-600 font-semibold">CPA Sites Solutions, Inc</p>
+                        </div>
+                        <p class="text-sm text-gray-500 font-medium">Winooski, VT</p>
+                    </div>
+                    <ul class="list-disc list-outside ml-4 space-y-2 text-gray-600 text-sm">
+                        <li>Customized and developed responsive websites using CSS, HTML, JavaScript, PHP, and Bootstrap.</li>
+                        <li>Resolved hardware, software, and connectivity issues with 100% CSAT.</li>
+                        <li>Trained clients on CMS customization and performed SEO analysis for traffic enhancement.</li>
+                        <li>Designed graphics with Photoshop to increase site appeal.</li>
+                    </ul>
+                </div>
+
+                <!-- SoverNet -->
+                <div class="relative pl-8 border-l-2 border-blue-200">
+                    <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-gray-300 ring-4 ring-white"></div>
+                    <div class="flex flex-col md:flex-row justify-between mb-4">
+                        <div>
+                            <h4 class="text-xl font-bold text-gray-900">Network Support Engineer</h4>
+                            <p class="text-blue-600 font-semibold">SoverNet Communications, Inc</p>
+                        </div>
+                        <p class="text-sm text-gray-500 font-medium">Winooski, VT</p>
+                    </div>
+                    <ul class="list-disc list-outside ml-4 space-y-2 text-gray-600 text-sm">
+                        <li>Configured Internetworking devices (DSL/Modem) and supported VOIP products (PBX).</li>
+                        <li>Maintained WAN/VLAN routers, switches, firewalls, and VPNs.</li>
+                        <li>Diagnosed telephony issues including call forwarding and voicemail configuration.</li>
+                        <li>Monitored network system logs for failure prevention.</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-gray-100 py-12 mt-12 border-t border-gray-200">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+            <p class="text-gray-500 text-sm">&copy; 2024 John Yak, MS, MBA. All Rights Reserved.</p>
+            <div class="mt-4 flex justify-center gap-6 text-gray-400">
+                <a href="#" class="hover:text-blue-600"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" class="hover:text-blue-600"><i class="fas fa-envelope"></i></a>
+                <a href="#" class="hover:text-blue-600"><i class="fas fa-file-pdf"></i></a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
